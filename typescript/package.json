@@ -1,0 +1,19 @@
+{
+  "name": "crowdsourcerer-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Example scripts for the CrowdSorcerer API",
+  "type": "module",
+  "scripts": {
+    "basic-task": "npx tsx basic-task.ts",
+    "web-research": "npx tsx web-research.ts",
+    "batch-processing": "npx tsx batch-processing.ts"
+  },
+  "dependencies": {
+    "@crowdsourcerer/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
